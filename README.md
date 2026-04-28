@@ -1,0 +1,3 @@
+# cloudpredict
+
+Project scaffold created.
